@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tsbuildinfo
+server/locker-db.json
+server/locker-db.json.tmp
+server/uploads/
+.env
